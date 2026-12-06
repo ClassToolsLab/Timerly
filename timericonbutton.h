@@ -1,0 +1,48 @@
+/**
+ * @file timericonbutton.h
+ * @brief 圆形图标按钮（播放/暂停/重置）：页面卡片与小窗共用的紧凑控件。
+ *
+ * @author ClassToolsLab
+ *
+ * Copyright 2025-2026 ClassToolsLab
+ *
+ * This file is part of ClassSuite.
+ *
+ * ClassSuite is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU Lesser General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * ClassSuite is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General Public License
+ * along with ClassSuite. If not, see <https://www.gnu.org/licenses/>.
+ */
+#ifndef TIMERICONBUTTON_H
+#define TIMERICONBUTTON_H
+
+#include <QAbstractButton>
+
+class TimerIconButton : public QAbstractButton {
+public:
+    enum class Glyph { Play, Pause, Reset };
+    enum class Look { Filled, Outlined };
+
+    explicit TimerIconButton(QWidget *parent = nullptr);
+
+    void setGlyph(Glyph glyph);
+    void setLook(Look look);
+    void setDiameter(int diameter);
+
+protected:
+    void paintEvent(QPaintEvent *event) override;
+
+private:
+    Glyph m_glyph = Glyph::Play;
+    Look m_look = Look::Filled;
+};
+
+#endif // TIMERICONBUTTON_H

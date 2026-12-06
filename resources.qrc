@@ -1,0 +1,14 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/timer">
+        <file>icons/app.png</file>
+        <file>icons/app_24.png</file>
+        <file>icons/app_48.png</file>
+        <file>icons/app_96.png</file>
+        <file>icons/app_512.png</file>
+        <file>icons/clock.svg</file>
+        <file>icons/timer.svg</file>
+        <file>icons/stopwatch.svg</file>
+        <file>icons/settings.svg</file>
+    </qresource>
+</RCC>
