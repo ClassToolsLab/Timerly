@@ -4,5 +4,5 @@
     "Version": "1.0.0",
     "Author": "ClassToolsLab",
     "Homepage": "https://github.com/ClassToolsLab/Timerly",
-    "Desc": "Timer and stopwatch tools"
+    "Desc": "计时工具，提供倒计时、秒表与时钟"
 }

@@ -185,7 +185,7 @@ bool TimerPlugin::init(WMessage &msg) {
             const WUrlScheme *urlScheme =
                 weBase ? weBase->getWEClass()->urlScheme() : nullptr;
             const QString scheme =
-                urlScheme ? urlScheme->instanceScheme() : QString();
+                urlScheme ? urlScheme->preferredScheme() : QString();
             if (scheme.isEmpty())
                 return;
 
